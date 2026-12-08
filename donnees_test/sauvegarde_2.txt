@@ -1,0 +1,74 @@
+# Donnees de test - sauvegarde numero 2 : partie a DEUX JOUEURS PROCHE DE LA FIN.
+# Alice a coule 4 navires de Bob et touche son Torpilleur (J9) ; il ne reste que J10.
+# Bob a coule 4 navires d'Alice et touche son Sous-marin (H8, I8) ; il ne reste que J8.
+# C'est a Alice de jouer : un tir en J10 termine la partie.
+BATAILLE_NAVALE_SAUVEGARDE v1
+date 2026-12-07_18:05
+mode 2
+niveau 0
+annulations 0
+joueur 0 humain Alice
+joueur 1 humain Bob
+navires 0 5
+Porte-avions 5 A1 H
+Croiseur 4 C2 V
+Contre-torpilleur 3 E5 H
+Sous-marin 3 H8 V
+Torpilleur 2 J1 H
+navires 1 5
+Porte-avions 5 B6 V
+Croiseur 4 H1 H
+Contre-torpilleur 3 A9 V
+Sous-marin 3 E2 H
+Torpilleur 2 J9 H
+coups 48
+0 E5 manque
+1 A1 touche
+0 E6 touche
+1 A2 touche
+0 D6 touche
+1 A3 touche
+0 C6 touche
+1 A4 touche
+0 B6 touche
+1 A5 coule
+0 A6 manque
+1 B5 manque
+0 F6 coule
+1 C2 touche
+0 H5 manque
+1 D2 touche
+0 H4 touche
+1 E2 touche
+0 H3 touche
+1 F2 coule
+0 H2 touche
+1 G7 manque
+0 H1 coule
+1 E5 touche
+0 A8 manque
+1 E6 touche
+0 A9 touche
+1 E7 coule
+0 B9 touche
+1 H1 manque
+0 C9 coule
+1 J1 touche
+0 E1 manque
+1 J2 coule
+0 E2 touche
+1 D8 manque
+0 E3 touche
+1 H8 touche
+0 E4 coule
+1 I8 touche
+0 J8 manque
+1 G8 manque
+0 J9 touche
+1 B9 manque
+0 I9 manque
+1 F9 manque
+0 G3 manque
+1 C5 manque
+prochain 0
+FIN

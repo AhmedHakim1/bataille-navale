@@ -1,0 +1,16 @@
+# Bataille navale - profils des joueurs (ABR ecrit en parcours prefixe)
+# Donnees de test : 9 joueurs, ecrits en prefixe d'un ABR equilibre (hauteur 4).
+# Racine Ines ; a gauche Bob (Alice, Chloe, Farid) ; a droite Lea (Karim, Nour, Sami).
+BATAILLE_NAVALE_SCORES v1
+joueurs 9
+# nom parties victoires meilleur_score total_tirs total_touches
+Ines 6 4 2980 340 98
+Bob 5 2 1620 310 70
+Alice 7 5 3120 380 112
+Chloe 3 1 1450 200 41
+Farid 4 3 2410 230 62
+Lea 2 0 150 160 25
+Karim 8 6 3300 430 131
+Nour 3 2 2050 190 47
+Sami 1 1 2130 58 17
+FIN

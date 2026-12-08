@@ -1,0 +1,20 @@
+# Fichiers produits par la compilation
+obj/
+*.o
+*.d
+bataille_navale
+bataille_navale.exe
+tests/tests_unitaires
+tests/tmp_test.txt*
+
+# Données de jeu locales (parties et scores du joueur) :
+# les données de test de référence sont dans donnees_test/
+donnees/
+*.tmp
+*.corrompu
+
+# Outils et systèmes
+vgcore.*
+.vscode/
+.idea/
+.DS_Store

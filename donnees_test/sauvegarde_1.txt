@@ -1,0 +1,31 @@
+# Donnees de test - sauvegarde numero 1 : DEBUT de partie contre l'IA (niveau moyen).
+# Alice a tire 3 fois (1 manque, 2 touches sur le Porte-avions adverse),
+# l'ordinateur a tire 3 fois (2 touches sur le Croiseur d'Alice). A Alice de jouer.
+BATAILLE_NAVALE_SAUVEGARDE v1
+date 2026-12-07_14:30
+mode 1
+niveau 2
+annulations 0
+joueur 0 humain Alice
+joueur 1 ordinateur Ordinateur
+navires 0 5
+Porte-avions 5 A1 H
+Croiseur 4 C2 V
+Contre-torpilleur 3 E5 H
+Sous-marin 3 H8 V
+Torpilleur 2 J1 H
+navires 1 5
+Porte-avions 5 B6 V
+Croiseur 4 H1 H
+Contre-torpilleur 3 A9 V
+Sous-marin 3 E2 H
+Torpilleur 2 J9 H
+coups 6
+0 E5 manque
+1 C2 touche
+0 C6 touche
+1 D2 touche
+0 D6 touche
+1 B2 manque
+prochain 0
+FIN
